@@ -1,0 +1,19 @@
+# Data: downloaded, not committed (61 MB)
+data/*
+!data/README.md
+
+# Fitted artefacts: rebuilt by the scripts
+models/*.joblib
+
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# OS / editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
