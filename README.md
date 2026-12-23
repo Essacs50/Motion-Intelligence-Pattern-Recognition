@@ -34,12 +34,14 @@ One owner per file. The owner's name is in the notebook title and in its file na
 ├── notebooks/                 the nine executed notebooks, in pipeline order
 ├── src/                       the modular code the notebooks are built from
 ├── scripts/                   data download, tuning, notebook builders, report build
-├── docs/                      run and split guide (Arabic)
+├── docs/                      run and split guide (Arabic) + discussion-guide/ (English)
 ├── report/report.pdf          the written report (3 pages)
 ├── results/                   every number as JSON + the figures
 ├── models/                    preprocessing metadata (the fitted scaler is rebuilt, not committed)
 └── data/                      not committed: see data/README.md
 ```
+
+Discussion and demo guide (English, 13 pages): [docs/discussion-guide/Motion_Intelligence_discussion_and_demo_guide_EN.pdf](docs/discussion-guide/Motion_Intelligence_discussion_and_demo_guide_EN.pdf) - the 10-minute demo plan, the step-by-step script, the numbers sheet, the expected questions and the study guide.
 
 ## Quick start
 
